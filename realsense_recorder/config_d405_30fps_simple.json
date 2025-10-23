@@ -1,0 +1,17 @@
+{
+  "color_resolution": {"width": 640, "height": 480},
+  "depth_resolution": {"width": 640, "height": 480},
+  "fps": 30,
+  "record_color": true,
+  "record_depth": true,
+  "record_pointcloud": false,
+  "output_format": {
+    "color_video": "mp4",
+    "depth_video": "mp4", 
+    "pointcloud": "ply",
+    "raw_data": "npz"
+  },
+  "depth_units": 0.001,
+  "clipping_distance": 2.0,
+  "enable_emitter": false
+}
